@@ -1,0 +1,45 @@
+# Selected publications, rendered on the homepage in this order.
+# authors: use "Shu Han" exactly so it gets highlighted; append "*" for equal contribution.
+# venue: leave empty for papers under review.
+
+- title: "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control"
+  authors: "Shu Han*, Bohan Li*, Shuaiwei Wang, Gen Li, Hangyu Li, Yu Dong, Ji Wu, Hao Zhao, and Xiaopeng Li"
+  venue:
+  image: loopca.png
+  links: []
+
+- title: "SPVC: Structured and Panoptic Video Fixing for Cross-Dataset Driving Scene Rendering"
+  authors: "Gen Li*, Shu Han*, Yun Xi Qiao, Hua Chen, Xuyang Dai, Bohan Li, Hao Zhao, and Chaojian Li"
+  venue:
+  image: spvc.png
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2608.17420
+
+- title: "UniCalib: Targetless LiDAR-Camera Calibration via Probabilistic Flow on Unified Depth Representations"
+  authors: "Shu Han, Xubo Zhu, Ji Wu, Ximeng Cai, Wen Yang, Huai Yu, and Gui-Song Xia"
+  venue: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2026"
+  image: unicalib.png
+  links:
+    - name: Paper
+      url: https://openaccess.thecvf.com/content/WACV2026/papers/Han_UniCalib_Targetless_LiDAR-camera_Calibration_via_Probabilistic_Flow_on_Unified_Depth_WACV_2026_paper.pdf
+    - name: Code
+      url: https://github.com/han-15/UniCalib
+
+- title: "QuadricsReg: Large-Scale Point Cloud Registration using Quadric Primitives"
+  authors: "Ji Wu, Huai Yu, Shu Han, Ximeng Cai, Mingfeng Wang, Wen Yang, and Gui-Song Xia"
+  venue: "IEEE Transactions on Robotics (T-RO) 2026"
+  image: quadricsreg.png
+  links:
+    - name: Paper
+      url: https://arxiv.org/abs/2412.02998
+    - name: Project
+      url: https://levenberg.github.io/QuadricsReg/
+
+- title: "I2D-LoCX: An Efficient, Precise and Robust Method for Camera Localization in LiDAR Maps"
+  authors: "Huai Yu, Xubo Zhu, Shu Han, Wen Yang, and Gui-Song Xia"
+  venue: "IEEE Robotics and Automation Letters (RA-L) 2025"
+  image: i2d-locx.png
+  links:
+    - name: Paper
+      url: https://ieeexplore.ieee.org/abstract/document/11045122

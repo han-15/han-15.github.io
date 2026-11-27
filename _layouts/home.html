@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <meta name="color-scheme" content="light dark">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon-16x16.png' | relative_url }}">
+    <link rel="manifest" href="{{ '/images/site.webmanifest' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  </head>
+
+  <body>
+    <header class="topbar">
+      <nav class="topbar-inner" aria-label="Sections">
+        <a class="topbar-name" href="#top">{{ site.author.name }}</a>
+        <ul>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top" class="wrap">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }} · Last updated {{ site.time | date: "%b %Y" }}</p>
+    </footer>
+
+    <script src="{{ '/assets/js/lightbox.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+  </body>
+</html>

@@ -1,0 +1,38 @@
+# Experience and education shown on the homepage.
+# advisors: list of {name, url}
+
+experience:
+  - role: "Research Intern"
+    org: "Institute for AI Industry Research (AIR), Tsinghua University"
+    url: https://air.tsinghua.edu.cn/en/index.htm
+    logo: tsinghua.png
+    date: "2025.07 – Present"
+    advisors:
+      - name: Prof. Hao Zhao
+        url: https://sites.google.com/view/fromandto
+
+  - role: "Research Assistant"
+    org: "CAPTAIN Lab, Wuhan University"
+    url: http://www.captain-whu.com/en/
+    logo: captain.png
+    date: "2023.07 – 2025.07"
+    advisors:
+      - name: Prof. Gui-Song Xia
+        url: http://www.captain-whu.com/en/person/xiaguisong.html
+      - name: Prof. Huai Yu
+        url: https://levenberg.github.io/
+
+education:
+  - degree: "Ph.D. in Electrical and Computer Engineering"
+    org: "University of Wisconsin–Madison"
+    url: https://www.wisc.edu/
+    logo: uw-crest.svg
+    date: "2026.09 – Present"
+    detail: ""
+
+  - degree: "B.E. in Software Engineering"
+    org: "Wuhan University"
+    url: https://en.whu.edu.cn/
+    logo: whu.png
+    date: "2022.09 – 2026.06"
+    detail: "GPA 3.95 / 4.00 · Rank 1 / 230"

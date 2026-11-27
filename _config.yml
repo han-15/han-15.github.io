@@ -1,0 +1,38 @@
+# Site settings. Jekyll does not reload this file while `jekyll serve` is running;
+# restart the server after editing it.
+
+title       : "Shu Han"
+description : "Ph.D. student at UW-Madison"
+url         : "https://han-15.github.io"
+baseurl     : ""
+repository  : "han-15/han-15.github.io"
+timezone    : America/Chicago
+
+author:
+  name          : "Shu Han"
+  avatar        : "images/avatar.jpg"
+  email         : "shuhan0016@gmail.com"
+  googlescholar : "https://scholar.google.com/citations?user=qZGkubsAAAAJ"
+  github        : "han-15"
+
+# Leave empty to disable Google Analytics.
+google_analytics_id :
+
+markdown : kramdown
+kramdown:
+  input: GFM
+
+include:
+  - _pages
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor
+  - .bundle
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from

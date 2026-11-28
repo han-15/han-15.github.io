@@ -54,7 +54,7 @@ redirect_from:
 
 <section id="publications" class="section">
   <div class="section-head">
-    <h2>Selected Publications</h2>
+    <h2>Publications</h2>
     <span class="section-note">* Equal contribution</span>
   </div>
   <ol class="pubs">

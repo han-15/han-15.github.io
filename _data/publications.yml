@@ -24,6 +24,22 @@
     - name: arXiv
       url: https://arxiv.org/abs/2611.34199
 
+- title: "Ego2Flow: Benchmarking the Traffic-System Impact of Autonomous Driving on Maps Distilled from Real-World Roads"
+  authors: "Yu Dong, Weiying Shen, Hangyu Li, Shu Han, Hong Li, Xiangbo Gao, Keshu Wu, Zhengzhong Tu, Soyoung Ahn, Zhiyuan Liu, and Xiaopeng Li"
+  venue:
+  image: ego2flow.jpg
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2611.17720
+
+- title: "Drive2Gauss: FeedForward 4D Gaussian Reconstruction from Multimodal Generative Driving Videos"
+  authors: "Tong Zhao, Zhiyuan Han, Lin Chen, Bowen Xie, Yunxi Qiao, Bohan Li, Weiqing Xiao, Gen Li, Shu Han, Xuyang Dai, Cheng Bi, Hao Zhao, and Chaojian Li"
+  venue:
+  image: drive2gauss.jpg
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2610.26585
+
 - title: "UniCalib: Targetless LiDAR-Camera Calibration via Probabilistic Flow on Unified Depth Representations"
   authors: "Shu Han, Xubo Zhu, Ji Wu, Ximeng Cai, Wen Yang, Huai Yu, and Gui-Song Xia"
   venue: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2026"

@@ -2,7 +2,8 @@
 # restart the server after editing it.
 
 title       : "Shu Han"
-description : "Ph.D. student at UW-Madison"
+description : "Shu Han is a Ph.D. student at the University of Wisconsin-Madison, researching World Modeling, Embodied AI, Robotics, and Autonomous Driving."
+tagline     : "Ph.D. Student at UW-Madison"
 url         : "https://han-15.github.io"
 baseurl     : ""
 repository  : "han-15/han-15.github.io"

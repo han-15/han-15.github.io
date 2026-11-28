@@ -31,6 +31,8 @@
   links:
     - name: arXiv
       url: https://arxiv.org/abs/2611.17720
+    - name: Code
+      url: https://github.com/Fisher-007/Ego2Flow
 
 - title: "Drive2Gauss: FeedForward 4D Gaussian Reconstruction from Multimodal Generative Driving Videos"
   authors: "Tong Zhao, Zhiyuan Han, Lin Chen, Bowen Xie, Yunxi Qiao, Bohan Li, Weiqing Xiao, Gen Li, Shu Han, Xuyang Dai, Cheng Bi, Hao Zhao, and Chaojian Li"

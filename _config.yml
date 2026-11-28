@@ -16,8 +16,8 @@ author:
   googlescholar : "https://scholar.google.com/citations?user=qZGkubsAAAAJ"
   github        : "han-15"
 
-# Google Tag Manager container ID. Leave empty to disable.
-google_tag_manager_id : "GTM-PND79WKC"
+# Google Analytics (GA4) measurement ID. Leave empty to disable.
+google_analytics_id : "G-PH4NNFQBCT"
 
 markdown : kramdown
 kramdown:

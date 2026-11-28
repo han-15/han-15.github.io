@@ -13,22 +13,23 @@ redirect_from:
   <div class="hero-text">
     <h1 id="name">Shu Han</h1>
     <p class="hero-role">
-      Ph.D. Student · Electrical and Computer Engineering<br>
+      Ph.D. Student <br>
       University of Wisconsin–Madison
     </p>
     <p>
       I am a first-year Ph.D. student at the University of Wisconsin–Madison,
       advised by <a href="https://engineering.wisc.edu/directory/profile/xiaopeng-li/">Prof. Xiaopeng Li</a>.
       Before that, I received my B.E. in Software Engineering from Wuhan University, where I worked with
-      <a href="http://www.captain-whu.com/en/person/xiaguisong.html">Prof. Gui-Song Xia</a> and
+      <a href="https://scholar.google.com/citations?user=SAUCVsEAAAAJ&hl=en">Prof. Gui-Song Xia</a> and
       <a href="https://levenberg.github.io/">Prof. Huai Yu</a>, and was a research intern at AIR, Tsinghua University
       with <a href="https://sites.google.com/view/fromandto">Prof. Hao Zhao</a>.
     </p>
-    <ul class="interests" aria-label="Research interests">
-      <li>Generative Models</li>
+    <p class="interests-label" id="interests-label">Research Interests</p>
+    <ul class="interests" aria-labelledby="interests-label">
+      <li>World Modeling</li>
+      <li>Embodied AI</li>
       <li>Robotics</li>
       <li>Autonomous Driving</li>
-      <li>3D Perception</li>
     </ul>
     <ul class="contact">
       {% if site.author.email %}
@@ -92,6 +93,11 @@ redirect_from:
         <p class="row-sub">Advisor{% if e.advisors.size > 1 %}s{% endif %}:
           {% for a in e.advisors %}<a href="{{ a.url }}">{{ a.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}
         </p>
+        {% if e.topics %}
+        <ul class="row-topics" aria-label="Topics">
+          {% for t in e.topics %}<li>{{ t }}</li>{% endfor %}
+        </ul>
+        {% endif %}
       </div>
       <span class="row-date">{{ e.date }}</span>
     </li>
@@ -107,6 +113,7 @@ redirect_from:
       <img class="row-logo" src="{{ '/images/' | append: e.logo | relative_url }}" alt="" loading="lazy">
       <div class="row-main">
         <h3>{{ e.degree }}</h3>
+        <p class="row-major">{{ e.major }}</p>
         <p><a href="{{ e.url }}">{{ e.org }}</a></p>
         {% if e.detail != "" %}<p class="row-sub">{{ e.detail }}</p>{% endif %}
       </div>
@@ -114,4 +121,8 @@ redirect_from:
     </li>
     {% endfor %}
   </ul>
+</section>
+
+<section class="visitors" aria-label="Visitor map">
+  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=c4c8cf&w=300&t=tt&d=zSEhmIfr3YpV77ZTwzKllyteVaCbfpPC20MieKREKPE&co=fcfcfb&ct=5f6368&cmo=b5121b&cmn=e8590c"></script>
 </section>

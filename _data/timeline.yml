@@ -1,15 +1,21 @@
 # Experience and education shown on the homepage.
 # advisors: list of {name, url}
+# topics: short keywords for what you worked on
 
 experience:
   - role: "Research Intern"
-    org: "Institute for AI Industry Research (AIR), Tsinghua University"
+    org: "AIR, Tsinghua University"
     url: https://air.tsinghua.edu.cn/en/index.htm
     logo: tsinghua.png
-    date: "2025.07 – Present"
+    date: "2025.07 – 2026.08"
     advisors:
       - name: Prof. Hao Zhao
         url: https://sites.google.com/view/fromandto
+    topics:
+      - Embodied AI
+      - World Modeling
+      - Autonomous Driving
+      - Robotics
 
   - role: "Research Assistant"
     org: "CAPTAIN Lab, Wuhan University"
@@ -18,21 +24,28 @@ experience:
     date: "2023.07 – 2025.07"
     advisors:
       - name: Prof. Gui-Song Xia
-        url: http://www.captain-whu.com/en/person/xiaguisong.html
+        url: https://scholar.google.com/citations?user=SAUCVsEAAAAJ&hl=en
       - name: Prof. Huai Yu
         url: https://levenberg.github.io/
+    topics:
+      - 3D Perception
+      - LiDAR-Camera Calibration
+      - Point Cloud Registration
+      - LiDAR Localization
 
 education:
-  - degree: "Ph.D. in Electrical and Computer Engineering"
+  - degree: "Ph.D."
+    major: "Electrical and Computer Engineering"
     org: "University of Wisconsin–Madison"
     url: https://www.wisc.edu/
     logo: uw-crest.svg
     date: "2026.09 – Present"
     detail: ""
 
-  - degree: "B.E. in Software Engineering"
+  - degree: "B.E."
+    major: "Software Engineering"
     org: "Wuhan University"
     url: https://en.whu.edu.cn/
     logo: whu.png
     date: "2022.09 – 2026.06"
-    detail: "GPA 3.95 / 4.00 · Rank 1 / 230"
+    detail: ""

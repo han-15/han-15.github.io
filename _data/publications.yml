@@ -16,6 +16,14 @@
     - name: arXiv
       url: https://arxiv.org/abs/2608.17420
 
+- title: "Loop4D: Embodied World Modeling with 4D VAEs and Looped Diffusion Transformers"
+  authors: "Gen Li, Fan Luo, Mengjun Lin, Shu Han, Bohan Li, and Hao Zhao"
+  venue:
+  image: loop4d.jpg
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2611.34199
+
 - title: "UniCalib: Targetless LiDAR-Camera Calibration via Probabilistic Flow on Unified Depth Representations"
   authors: "Shu Han, Xubo Zhu, Ji Wu, Ximeng Cai, Wen Yang, Huai Yu, and Gui-Song Xia"
   venue: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2026"
@@ -36,6 +44,16 @@
     - name: Project
       url: https://levenberg.github.io/QuadricsReg/
 
+- title: "Diffusion Knows Transparency: Repurposing Video Diffusion for Transparent Object Depth and Normal Estimation"
+  authors: "Shaocong Xu, Songlin Wei, Qizhe Wei, Zheng Geng, Hong Li, Licheng Shen, Qianpu Sun, Shu Han, Bin Ma, Bohan Li, Chongjie Ye, Yuhang Zheng, Nan Wang, Saining Zhang, and Hao Zhao"
+  venue: "IEEE International Conference on Robotics and Automation (ICRA) 2026"
+  image: dkt.png
+  links:
+    - name: Paper
+      url: https://arxiv.org/abs/2512.23705
+    - name: Project
+      url: https://daniellli.github.io/projects/DKT/
+
 - title: "I2D-LoCX: An Efficient, Precise and Robust Method for Camera Localization in LiDAR Maps"
   authors: "Huai Yu, Xubo Zhu, Shu Han, Wen Yang, and Gui-Song Xia"
   venue: "IEEE Robotics and Automation Letters (RA-L) 2025"
@@ -43,3 +61,11 @@
   links:
     - name: Paper
       url: https://ieeexplore.ieee.org/abstract/document/11045122
+
+- title: "SGE-GLoc: Semantic Gaussian Ellipsoid Scene Graphs for Efficient LiDAR Global Localization"
+  authors: "Ximeng Cai, Ji Wu, Shu Han, Yu Li, Wen Yang, Huai Yu, and Gui-Song Xia"
+  venue: "IEEE Robotics and Automation Letters (RA-L) 2025"
+  image: sge-gloc.png
+  links:
+    - name: Paper
+      url: https://ieeexplore.ieee.org/document/11297823

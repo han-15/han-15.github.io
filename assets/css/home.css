@@ -339,20 +339,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   padding-top: 0.1rem;
 }
 
-/* ---------- Visitor map (MapMyVisitors) ---------- */
-
-.visitors {
-  display: flex;
-  justify-content: center;
-  margin-top: 2.5rem;
-  min-height: 150px;
-}
-.visitors > * {
-  max-width: 100%;
-  border-radius: var(--radius);
-  overflow: hidden;
-}
-
 /* ---------- Footer ---------- */
 
 .site-footer {

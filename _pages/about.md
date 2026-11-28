@@ -122,7 +122,3 @@ redirect_from:
     {% endfor %}
   </ul>
 </section>
-
-<section class="visitors" aria-label="Visitor map">
-  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=c4c8cf&w=300&t=tt&d=zSEhmIfr3YpV77ZTwzKllyteVaCbfpPC20MieKREKPE&co=fcfcfb&ct=5f6368&cmo=b5121b&cmn=e8590c"></script>
-</section>

@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% if site.google_tag_manager_id %}{% include analytics.html %}{% endif %}
     {% include seo.html %}
     <meta name="color-scheme" content="light dark">
     <link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
@@ -13,6 +14,7 @@
   </head>
 
   <body>
+    {% if site.google_tag_manager_id %}{% include analytics-noscript.html %}{% endif %}
     <header class="topbar">
       <nav class="topbar-inner" aria-label="Sections">
         <a class="topbar-name" href="#top">{{ site.author.name }}</a>
@@ -33,6 +35,5 @@
     </footer>
 
     <script src="{{ '/assets/js/lightbox.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-    {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
   </body>
 </html>

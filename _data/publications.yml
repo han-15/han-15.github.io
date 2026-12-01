@@ -6,7 +6,9 @@
   authors: "Shu Han*, Bohan Li*, Shuaiwei Wang, Gen Li, Hangyu Li, Yu Dong, Ji Wu, Hao Zhao, and Xiaopeng Li"
   venue:
   image: loopca.png
-  links: []
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2611.41903
 
 - title: "SPVC: Structured and Panoptic Video Fixing for Cross-Dataset Driving Scene Rendering"
   authors: "Gen Li*, Shu Han*, Yun Xi Qiao, Hua Chen, Xuyang Dai, Bohan Li, Hao Zhao, and Chaojian Li"
